@@ -1253,6 +1253,7 @@ cdi,2026-11-27,0.050788,diaria,% ao dia
 cdi,2026-11-30,0.050788,diaria,% ao dia
 cdi,2026-12-01,0.050788,diaria,% ao dia
 cdi,2026-12-02,0.050788,diaria,% ao dia
+cdi,2026-12-03,0.050788,diaria,% ao dia
 ibovespa,2021-12-06,106859.0,diaria,pontos
 ibovespa,2021-12-07,107558.0,diaria,pontos
 ibovespa,2021-12-08,108096.0,diaria,pontos
@@ -2500,6 +2501,7 @@ ibovespa,2026-11-30,178348.0,diaria,pontos
 ibovespa,2026-12-01,174631.0,diaria,pontos
 ibovespa,2026-12-02,172625.0,diaria,pontos
 ibovespa,2026-12-03,170703.0,diaria,pontos
+ibovespa,2026-12-04,170285.0,diaria,pontos
 ipca,2022-01-01,0.54,mensal,% no mês
 ipca,2022-02-01,1.01,mensal,% no mês
 ipca,2022-03-01,1.62,mensal,% no mês
@@ -3813,3 +3815,4 @@ usdbrl,2026-11-30,5.5501,diaria,R$/US$
 usdbrl,2026-12-01,5.5686,diaria,R$/US$
 usdbrl,2026-12-02,5.5912,diaria,R$/US$
 usdbrl,2026-12-03,5.6065,diaria,R$/US$
+usdbrl,2026-12-04,5.6934,diaria,R$/US$
