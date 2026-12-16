@@ -1,5 +1,4 @@
 serie,data,valor,frequencia,unidade
-cdi,2021-12-15,0.034749,diaria,% ao dia
 cdi,2021-12-16,0.034749,diaria,% ao dia
 cdi,2021-12-17,0.034749,diaria,% ao dia
 cdi,2021-12-20,0.034749,diaria,% ao dia
@@ -1254,7 +1253,6 @@ cdi,2026-12-09,0.050788,diaria,% ao dia
 cdi,2026-12-10,0.050788,diaria,% ao dia
 cdi,2026-12-11,0.050788,diaria,% ao dia
 cdi,2026-12-14,0.050788,diaria,% ao dia
-ibovespa,2021-12-15,107370.0,diaria,pontos
 ibovespa,2021-12-16,108212.0,diaria,pontos
 ibovespa,2021-12-17,107201.0,diaria,pontos
 ibovespa,2021-12-20,105020.0,diaria,pontos
@@ -2561,7 +2559,6 @@ ipca,2026-08-01,-0.32,mensal,% no mês
 ipca,2026-09-01,0.82,mensal,% no mês
 ipca,2026-10-01,0.14,mensal,% no mês
 ipca,2026-11-01,0.36,mensal,% no mês
-usdbrl,2021-12-15,5.7127,diaria,R$/US$
 usdbrl,2021-12-16,5.6963,diaria,R$/US$
 usdbrl,2021-12-17,5.6959,diaria,R$/US$
 usdbrl,2021-12-20,5.7055,diaria,R$/US$
@@ -3816,3 +3813,4 @@ usdbrl,2026-12-09,5.6853,diaria,R$/US$
 usdbrl,2026-12-10,5.7344,diaria,R$/US$
 usdbrl,2026-12-11,5.7407,diaria,R$/US$
 usdbrl,2026-12-14,5.7686,diaria,R$/US$
+usdbrl,2026-12-15,5.7868,diaria,R$/US$
